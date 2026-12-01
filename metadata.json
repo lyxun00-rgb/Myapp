@@ -1,0 +1,6 @@
+{
+  "name": "인하공전 마켓 (InhaTC Market)",
+  "description": "인하공업전문대학(@itc.ac.kr) 재학생 전용 안심 캠퍼스 직거래 장터 — 공강 시간표 매칭 및 캠퍼스 안심스팟 거래",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
